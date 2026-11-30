@@ -1,1 +1,1 @@
-# ems-algasesor-temperature-management
+# ems-algasensors-device-management
